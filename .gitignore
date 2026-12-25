@@ -1,0 +1,29 @@
+.env
+__pycache__/
+venv/
+workspace/
+.DS_Store
+
+# Local configuration and credentials
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+keys/
+key/
+
+# Logs, dumps, databases, and datasets
+*.log
+logs/
+*.dump
+dumps/
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+databases/
+datasets/
+dataset/
